@@ -4,4 +4,4 @@ Voor deze leertaak ga ik aan de slag voor een nieuwe opdrachtgever, namelijk de 
 
 - [Analyseren 🔎](https://github.com/TygoWolven/the-startup-responsive-interactieve-website/wiki/1.-Analyseren-%F0%9F%94%8E)
 - [Ontwerpen ✏️](https://github.com/TygoWolven/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F)
-- [Bouwen ](https://github.com/TygoWolven/the-startup-responsive-interactieve-website/wiki/3.-Bouwen-%F0%9F%9B%A0%EF%B8%8F)
+- [Bouwen 🛠️](https://github.com/TygoWolven/the-startup-responsive-interactieve-website/wiki/3.-Bouwen-%F0%9F%9B%A0%EF%B8%8F)
