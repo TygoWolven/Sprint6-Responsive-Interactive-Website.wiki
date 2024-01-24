@@ -1,1 +1,3 @@
+Ik heb een nieuwe structuur gemaakt voor een Wiki, omdat ik denk dat dit een betere manier is om alles te documenteren dan wat ik op dit moment heb.
+
 ![image](https://github.com/TygoWolven/the-startup-responsive-interactieve-website/assets/144010858/664c156c-4dae-4e97-abb2-771f0586a88b)
