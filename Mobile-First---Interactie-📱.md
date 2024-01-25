@@ -2,7 +2,7 @@
 
 ## Interactie
 
-Je ziet de knop "Luister live" in de navigatiebalk staan. Dit is feed-forward, het laat zien dat je live kunt gaan luisteren zodra je op de knop klikt.
+Je ziet de knop "Luister live" in de navigatiebalk staan. Dit is feed-forward, het laat zien dat je live kunt gaan luisteren zodra je op de knop klikt. Als feedback komt er een mediaplayer in beeld te staan, waar je naar de live-radio van het BNR kunt luisteren.
 
 <img width="700" src="https://github.com/TygoWolven/the-startup-responsive-interactieve-website/assets/144010858/8174ba9d-ff29-41a3-9b8c-2aac08505acc">
 
