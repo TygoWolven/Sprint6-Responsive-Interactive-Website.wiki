@@ -17,4 +17,6 @@ Over CSS gesproken, voor de mediaplayer heb ik een aantal properties moeten geve
 <img height="600" src="https://github.com/TygoWolven/Landingspages-BNR-Radio/assets/144010858/5c9f7cbd-cf27-49ef-b9fc-6af42913da03">
 <img height="600" src="https://github.com/TygoWolven/Landingspages-BNR-Radio/assets/144010858/2bf4fb5d-7258-408a-8523-ee501f750b8d">
 
+En dan als laatste, de Javascript. Hier kwam niet veel bij kijken. Ik maakte de constanten aan om de elementen een functie mee te kunnen geven, en daarbij vertelde ik de elementen dat zodra er op ze geklikt word, de audio moet gaan afspelen. Dit heb ik gedaan met een if/else statement, omdat hierbij ook het icoontje moet veranderen. Dus als de muziek aan het spelen is, moet er een pauzeknop zijn, en als de muziek op pauze staat, moet er een play knop zijn.
 
+<img width="700" src="https://github.com/TygoWolven/Landingspages-BNR-Radio/assets/144010858/6ddf4e4e-dc36-4070-9d86-6fdd82b231f6">
