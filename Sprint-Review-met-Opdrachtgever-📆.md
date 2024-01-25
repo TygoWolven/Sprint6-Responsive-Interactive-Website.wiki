@@ -11,3 +11,4 @@ Op Donderdag 25 Januari zijn we terug gegaan naar de opdrachtgever met ons proje
 - Grappig! Dat je de interactie zo hebt gemaakt, dit is namelijk hoe de mediaplayer vroeger was op onze site.
 - In de achtergrond van deze pagina worden kleuren gebruikt die niet in ons kleurenpalet staan, let hierbij op.
 - Het is duidelijk dat het de bedoeling is dat je moet gaan luisteren naar een programma. Daarvoor is het bedoeld.
+- De tekst in de luisteropties sluiten niet goed aan bij de titel, het zou beter af zijn zonder titel. 
