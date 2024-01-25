@@ -8,4 +8,11 @@ Je ziet de knop "Luister live" in de navigatiebalk staan. Dit is feed-forward, h
 
 <img width="700" src="https://github.com/TygoWolven/Landingspages-BNR-Radio/assets/144010858/32038366-c0cb-403d-87e8-d499b60dafed">
 
-Om deze te realiseren heb ik gebruik gemaakt van zowel HTML, CSS als Javascript. Ik zal hier onder aantonen hoe ik dit heb gedaan.
+Om deze interactie te realiseren heb ik gebruik gemaakt van zowel HTML, CSS als Javascript. In de HTML heb ik een aparte 'section' gemaakt die ik verberg onder de navigatiebalk. Deze bevat een aantal 'divs' om een 'grid' op te stellen, waardoor ik alle elementen simpel kan positioneren binnen de mediaplayer. Hierbij heb ik alle elementen hun eigen 'class' of 'id' gegeven om deze via CSS gemakkelijk aan te kunnen spreken.
+
+![image](https://github.com/TygoWolven/Landingspages-BNR-Radio/assets/144010858/36280930-9e7d-4ac2-a3b6-e50152a9da4f)
+
+Over CSS gesproken, voor de mediaplayer heb ik een aantal properties moeten geven aan de gebruikte 'section'. Denk hierbij aan een achtergrondkleur, wat padding, maar ook een z-index om de mediaplayer daadwerkelijk achter de navigatiebalk te verstoppen! Ook is in de onderstaande afbeelding te zien hoe ik de 'grid' heb opgezet.
+
+![image](https://github.com/TygoWolven/Landingspages-BNR-Radio/assets/144010858/5c9f7cbd-cf27-49ef-b9fc-6af42913da03)
+
