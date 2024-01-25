@@ -1,5 +1,11 @@
 ## Mobile First
 
+Ik merkte al snel dat bij mobile-first werken, je snel problemen krijgt met de layout. Hierdoor heb ik de eerste pagina desktop-first gebouwd, en vervolgens responsive gemaakt tot een mobiel formaat. Dit was natuurlijk niet de bedoeling, maar niet getreurd! Ik moest toch nog een pagina maken!
+
+Voor de 2e pagina heb ik mij wel goed aan mobile-first gehouden, alleen vond ik het niet erg prettig werken. Ik wil altijd graag alles mooi maken, en om dan gelijk te beginnen op een smal scherm gaf mij wederom problemen met de layout. Alleen deze keer heb ik mij hier doorheen geslagen! En met een aantal media-queries is het me toch gelukt om mobile-first een volledig responsive website te maken.
+
+De conclusie die ik hieruit kan trekken, is dat ik liever niet mobile-first aan de slag ga.
+
 ## Interactie
 
 Je ziet de knop "Luister live" in de navigatiebalk staan. Dit is feed-forward, het laat zien dat je live kunt gaan luisteren zodra je op de knop klikt. Als feedback komt er een mediaplayer in beeld te staan, waar je naar de live-radio van het BNR kunt luisteren.
