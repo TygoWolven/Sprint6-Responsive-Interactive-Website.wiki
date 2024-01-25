@@ -10,4 +10,4 @@ Op Donderdag 25 Januari zijn we terug gegaan naar de opdrachtgever met ons proje
 
 - Grappig! Dat je de interactie zo hebt gemaakt, dit is namelijk hoe de mediaplayer vroeger was op onze site.
 - In de achtergrond van deze pagina worden kleuren gebruikt die niet in ons kleurenpalet staan, let hierbij op.
-- Het is heel duidelijk dat het de bedoeling is dat je moet gaan luisteren naar een van onze programma's.
+- Het is heel duidelijk dat het de bedoeling is dat je moet gaan luisteren naar een van onze programma's. Dat is ook precies waar deze pagina voor bedoeld is.
