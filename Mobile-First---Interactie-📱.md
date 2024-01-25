@@ -7,3 +7,5 @@ Je ziet de knop "Luister live" in de navigatiebalk staan. Dit is feed-forward, h
 <img width="700" src="https://github.com/TygoWolven/the-startup-responsive-interactieve-website/assets/144010858/8174ba9d-ff29-41a3-9b8c-2aac08505acc">
 
 <img width="700" src="https://github.com/TygoWolven/Landingspages-BNR-Radio/assets/144010858/32038366-c0cb-403d-87e8-d499b60dafed">
+
+Om deze te realiseren heb ik gebruik gemaakt van zowel HTML, CSS als Javascript. Ik zal hier onder aantonen hoe ik dit heb gedaan.
